@@ -6,9 +6,13 @@
 
 # Ryan Brubeck
 
-AI infrastructure and application security researcher focused on MCP/server-side tooling, agentic control planes, SSRF, authentication and authorization boundaries, unsafe execution, and coordinated disclosure.
+AI security researcher and agentic security engineer. I find and disclose vulnerabilities in MCP servers, AI agents, and LLM application infrastructure, and I build the agent harnesses I do that research with.
 
-[Download my cybersecurity resume](./Ryan_Brubeck_Resume_Cybersecurity_2026.pdf)
+**Focus:** MCP security · AI agent security · LLM application security · offensive security · vulnerability research · secure code review · AI red teaming · coordinated disclosure
+
+**Open to** security research, application security, and AI security engineering roles, and to scoped source-code audits. Reach me through [vonbrubeck.com/contact](https://www.vonbrubeck.com/contact) or [LinkedIn](https://linkedin.com/in/brubeckr).
+
+[Download my cybersecurity resume](./Ryan_Brubeck_Resume_Cybersecurity_2026.pdf) · [Selected High and Critical findings](https://www.vonbrubeck.com/research) · [Bug write-ups](https://www.vonbrubeck.com/writeups)
 
 ## Security research
 
@@ -17,7 +21,18 @@ AI infrastructure and application security researcher focused on MCP/server-side
 - **AWS:** Publicly credited by AWS for a PostgreSQL MCP read-only enforcement bypass leading to OS command execution under specific elevated database-role prerequisites. AWS rates it Important; the linked GitHub advisory rates it Critical. [AWS-2026-104](https://aws.amazon.com/security/security-bulletins/2026-104-aws/) / [GHSA-fph8-pg5w-78fv](https://github.com/advisories/GHSA-fph8-pg5w-78fv).
 - **IBM MCP Context Forge:** Publicly credited for a [RestrictedPython sandbox escape](https://github.com/IBM/mcp-context-forge/security/advisories/GHSA-xm98-3vcf-fph7), rated Critical for HTTP exposure and High for stdio. The project added [regression coverage](https://github.com/IBM/mcp-context-forge/compare/v1.0.1...v1.0.2). A second [published SSRF advisory](https://github.com/IBM/mcp-context-forge/security/advisories/GHSA-c7vv-9h9c-fvj4) credits me; its update narrows the claim: the REST tool path was not exploitable as filed, while Gateway/A2A paths were source-evident but not runtime-validated in that update.
 
+- **Newer High and Critical records**, listed with sources at [vonbrubeck.com/research](https://www.vonbrubeck.com/research): Google MCP Toolbox for Databases path traversal ([CVE-2026-11720](https://www.cve.org/CVERecord?id=CVE-2026-11720), Critical), Langroid SQLChatAgent blocklist bypass ([GHSA-6xc5-4r68-67fc](https://github.com/advisories/GHSA-6xc5-4r68-67fc) / CVE-2026-54760, Critical), Windows-MCP unauthenticated PowerShell control over HTTP transports ([GHSA-vrxg-gm77-7q5g](https://github.com/advisories/GHSA-vrxg-gm77-7q5g) / CVE-2026-48989, High), and Uni-CLI browser-originated localhost requests ([GHSA-v3f4-w7r7-v3hm](https://github.com/advisories/GHSA-v3f4-w7r7-v3hm), High).
+
 I count a result only after a maintainer, platform, published advisory, fix, or case trail validates it. Scanner output and unconfirmed submissions are not counted as wins.
+
+## Agentic security engineering
+
+- **Custom offensive-security harness.** I built and run a custom offsec harness for agentic security engineering and vulnerability discovery. Coding agents work in staged, evidence-gated steps on dedicated Linux hosts around the clock, under a script supervisor rather than a model. Candidate findings are reviewed by a separate session on a different model family, proofs are re-run offline with a negative control, and code citations are checked mechanically. Nothing is submitted without me.
+- **Coding agents every day.** I have worked with Claude Code and the Codex CLI daily since early 2026, across three machines, including multi-agent orchestration, subagents, custom skills, hooks, and MCP servers.
+- **Evals.** I run regular evals on my own agent workflows to track drift, token usage, and efficiency per token and per unit of time. Answer keys are computed by script before the model answers, and judgment calls go to a blinded judge from a different model family.
+- **Operations.** Context budgeting and session rotation, model routing across providers, quota and spend guards, refusal detection, and isolated review environments for untrusted code.
+
+**Tools I use daily:** Claude Code, Codex CLI, MCP (stdio and HTTP transports), Python, Bash, TypeScript/Node.js, Linux, tmux, systemd timers, SSH, Tailscale, Docker, QEMU, bubblewrap, git and the GitHub CLI, ripgrep, jq, Semgrep, Gitleaks, Slither, Aderyn, Foundry, nmap, Lynis, Chrome DevTools Protocol, Next.js, Prisma, SQLite, PostgreSQL.
 
 ## Publicly attributable security work
 
@@ -52,6 +67,9 @@ Current research areas include MCP and agent/tool trust boundaries, server-side 
 
 ## Public projects
 
+- [Agent Surface Map](https://github.com/dodge1218/agent-surface-map) — local-first install-risk scanner for MCP servers, skills, plugins, and coding-agent tools; CLI and MCP server, with a top-ten AI tool security review checklist
+- [ProofTicket](https://github.com/dodge1218/pt) — structured handoffs, human approvals, and proof-of-work receipts for human and AI coworkers (Next.js, Prisma, MCP adapter)
+- [zen](https://github.com/dodge1218/zen) — CPU and RAM audit and cleanup for AI-agent workflows
 - [ContextClaw](https://github.com/dodge1218/contextclaw) — deterministic context budgeting for long-running agent sessions
 - [PromptLens](https://github.com/dodge1218/promptlens) — local-first AI usage analytics for exported conversations
 - [task-rag-mcp](https://github.com/dodge1218/task-rag-mcp) — local MCP retrieval for task instructions and project memory

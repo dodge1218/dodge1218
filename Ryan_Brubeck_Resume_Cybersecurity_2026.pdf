@@ -19,61 +19,75 @@ endobj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://github.com/dodge1218)
->> /Border [ 0 0 0 ] /Rect [ 54 687.28 136.4013 697 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 46 692.94 135.5224 703.5 ] /Subtype /Link /Type /Annot
 >>
 endobj
 5 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://linkedin.com/in/brubeckr)
->> /Border [ 0 0 0 ] /Rect [ 143.0109 687.28 230.337 697 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 142.7032 692.94 237.576 703.5 ] /Subtype /Link /Type /Annot
 >>
 endobj
 6 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://aws.amazon.com/security/security-bulletins/2026-104-aws/)
->> /Border [ 0 0 0 ] /Rect [ 364.4224 560.54 419.4522 570.2 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://www.vonbrubeck.com/research)
+>> /Border [ 0 0 0 ] /Rect [ 244.7568 692.94 345.992 703.5 ] /Subtype /Link /Type /Annot
 >>
 endobj
 7 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/advisories/GHSA-fph8-pg5w-78fv)
->> /Border [ 0 0 0 ] /Rect [ 426.1659 560.54 448.9796 570.2 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://aws.amazon.com/security/security-bulletins/2026-104-aws/)
+>> /Border [ 0 0 0 ] /Rect [ 428.3284 558.48 487.118 568.8 ] /Subtype /Link /Type /Annot
 >>
 endobj
 8 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/IBM/mcp-context-forge/security/advisories/GHSA-xm98-3vcf-fph7)
->> /Border [ 0 0 0 ] /Rect [ 259.7804 537.74 290.6441 547.4 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://github.com/advisories/GHSA-fph8-pg5w-78fv)
+>> /Border [ 0 0 0 ] /Rect [ 56 547.48 142.5074 557.8 ] /Subtype /Link /Type /Annot
 >>
 endobj
 9 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/IBM/mcp-context-forge/compare/v1.0.1...v1.0.2)
->> /Border [ 0 0 0 ] /Rect [ 297.3578 537.74 336.7304 547.4 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://github.com/IBM/mcp-context-forge/security/advisories/GHSA-xm98-3vcf-fph7)
+>> /Border [ 0 0 0 ] /Rect [ 239.0854 523.28 272.0578 533.6 ] /Subtype /Link /Type /Annot
 >>
 endobj
 10 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/IBM/mcp-context-forge/security/advisories/GHSA-c7vv-9h9c-fvj4)
->> /Border [ 0 0 0 ] /Rect [ 506.2956 527.34 537.1593 537 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://www.vonbrubeck.com/research)
+>> /Border [ 0 0 0 ] /Rect [ 167.8344 477.08 199.3792 487.4 ] /Subtype /Link /Type /Annot
 >>
 endobj
 11 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/dodge1218/dodge1218#publicly-attributable-security-work)
->> /Border [ 0 0 0 ] /Rect [ 430.6015 504.54 482.049 514.2 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://github.com/dodge1218)
+>> /Border [ 0 0 0 ] /Rect [ 387.659 452.88 442.6216 463.2 ] /Subtype /Link /Type /Annot
 >>
 endobj
 12 0 obj
 <<
-/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R ] /Contents 16 0 R /MediaBox [ 0 0 612 792 ] /Parent 15 0 R /Resources <<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/dodge1218/agent-surface-map)
+>> /Border [ 0 0 0 ] /Rect [ 107.254 336.78 180.87 347.1 ] /Subtype /Link /Type /Annot
+>>
+endobj
+13 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/dodge1218/pt)
+>> /Border [ 0 0 0 ] /Rect [ 515.9002 336.78 559.3904 347.1 ] /Subtype /Link /Type /Annot
+>>
+endobj
+14 0 obj
+<<
+/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R ] /Contents 18 0 R /MediaBox [ 0 0 612 792 ] /Parent 17 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 
   /Trans <<
@@ -81,58 +95,60 @@ endobj
 >> /Type /Page
 >>
 endobj
-13 0 obj
-<<
-/PageMode /UseNone /Pages 15 0 R /Type /Catalog
->>
-endobj
-14 0 obj
-<<
-/Author (Ryan Brubeck) /CreationDate (D:20261119154645-05'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261119154645-05'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (\(unspecified\)) /Title (Ryan Brubeck - Independent Security Researcher) /Trapped /False
->>
-endobj
 15 0 obj
 <<
-/Count 1 /Kids [ 12 0 R ] /Type /Pages
+/PageMode /UseNone /Pages 17 0 R /Type /Catalog
 >>
 endobj
 16 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2835
+/Author (Ryan Brubeck) /CreationDate (D:20261212202905-05'00') /Creator (\(unspecified\)) /Keywords (AI security, MCP security, agent security, LLM security, vulnerability research, offensive security, application security, CVE, GHSA, Claude Code, Codex) /ModDate (D:20261212202905-05'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (AI security, MCP security, agent security, vulnerability research, offensive security) /Title (Ryan Brubeck - Security Researcher, AI, MCP and Agent Security) /Trapped /False
+>>
+endobj
+17 0 obj
+<<
+/Count 1 /Kids [ 14 0 R ] /Type /Pages
+>>
+endobj
+18 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 3819
 >>
 stream
-Gau0DflGh,(4FM1i$mcUVC7R14a@oJQ=EWN[Nj0Wb=`XB65%ut_$31Y?1[T-/kAUC>%*prVGq_1,aQ'4HZ1T"f#,P7s.bg`Z[d0O4QcGj=>OmR%Tm\hk/"[ehKee8iIHpd+U6tplhRF\N-0Pu4;`Cgm<dm@@*J9**>\3hCO7U'Z*)E#]<:%h<DSq,4C`$8$q5:<(DcqkK"o`7TCI3?S_('RHbH;'8un,O=*AGakBaL]c[PM@SLh'Kj9#?:_c@s2[5?3G.13n6Zk]&.QVA:_4o7(Jh7[^4@rsc2ltCQ%C(Q);;H`#PXIlt+RIF<(q,VNkh+k6D:L;*1H(EomfBJ?B4Zn!d=]gC;n!fQb`/RaMC<U5D&sQ];Pas*ke8TAar!Z)Z;4kD:.W6#sNATBFV!YauMDrED]ntS?"BJN0&t.R6=Cu`<bdt3U]%+OBkr3(i*B,B,Fo+(E?5:39c,J[WhRZj>i3qdfn%7FqT:OiC8l#WZ=#_WISEN+2_GV_"J&=7h\VqCZ@qf&JH":G2fNMtjP0DLG(IjaR.CF+GX9tXCKJ"7a1JHQM#"C&[F5sP6'pXJ$R*$?!:3^K](aC8CUro]/Gbh_Eh*,iFCkb([_a7@81"T<2q#WoNou(C7P'SBJ/jr`2,9K<$k(^2oSlL-`T5oLN=X7J/bp&u@*97;g@p)3V.`d=7>qjd,<9VVr7hg_FXj&(<-Y\naE.(3;$CQ_Pra9GU6fGK9bSrE"qeh4kk-M\],5=*$c<'W%Ed#PW(EY<6n/&1[C`#opGP$YGRdB"])<4:"n"B4a5'rmc<-:NN2(qa[@j[e+cl#UjS-PY,fS4T%1P/M%ce'mp6AaVk77Ns/PVjd/A5#S[D!]qFTK]akZ3$s1UTskn,NK=f&bTc+&+rKS^E*YGM2`^\0VkfW8aY;)V@</m6fa<d?khrm1,k%tQZBG"cEIL,RBWgO"<cYEES-`\3j?W>?#GUe@;0tB-1WfbA5jLob\nP:"l/VB!V!5]gf.]a-AaE3__WkW_,2n5=;(DEQ'oH1^kpF?V,#-fU*rIhZ>2FSp`Bf,KqYrV'rAh,BnOi8#k<:dr1++]rc@bA,LO$/7NmSM#3T0Z_(W9t0H2TET<BfLBI'=I15lh`?:Q1cC'gMRN^+d^QE?7hRh[5-V*Kkb`733BBS3OOMb("5(khR5@WR>4U5TWamq>-me3])N8dR\TaMN1V.L2Q\KSqZgg@3=6?lu5U/Aig$chfF+L2,qZ*(X0MLSI*!GeJYK]+6.PIWbA)bLQ5m<dTGsdJo++(2'7UZ=YRBhuXJ(hM>YjT=rH*-\[0CM=BHs)<@FWfNf1'cNWi,DI<<>^\FWdAfMcWGSb,,ggq&P>*c$XVC..5/kdhH#9XBC.LO#t15<)kj6CHrM8Y9,/<G7r=C$W!87N*[DbjfT"mBL15"m8l-A?bO)A&%3ea`d-&ILa)K6R)@F/o*X@m!*E`0rn+Fqd]0TTaH'APp<UC;U0,"COH'dNa80:AlW:!<mfQr,M.iW3oAhbG_nud!2E\SCsn*ltOJZNLP7k596hKjS&F7L74toJr.DJ0f<#s.X_gLU83_[N#`f)a`G-"d9DVs(^]4[;CR4@143]7o:J>%/%N2k^H:d/<5rAHOdf/Qs3p-RTK/9(>-0Cf&K*jo32hF6V=M`:QU7Q(Z+-?G/jqm%1$L3%++AZ>4V!-?bGXWP)WdN!/!?]k-VpL'*,aujfCL]"%pVSe\+l8*$mrk:g":#)8uTC!/mm0lBT*iEo:A\Fc5-Mn>u#%K@b.Q1#@eiiDUZD(5A]E0`0/jk,k1>)a\q[]WT)./g+hl@fa@3u_Yti)h>e=Y$m;^BH=L`m;B0c_opdNPpJeh0Q/Ju9-2`>d;[.'D'H2K%MVeUC=@&i.^4SG)@*m_;902!GSbu_0OYW?eOS%rA*fiA8+1lukS%BmBMP''.BSjktnS<YM&Sm$>[#37"OG%dZ-8q,+Ccn[j"tN.#XY'B'GTEQGYS'2OdW-<;_EX/1lIe@U/1Au[??)kM/"+\H^!^g-UE)0Z74dhfG3&P&c.AF`52.q<23if96.bH(YZ,qp6:UIOYVAD@O`bDtluaF5XJh'*:HG>g1FQb@S5nOCZPd3NeO!h3ohE!k=ps`BrpEZ+_2n@[B3E_)AXE2^F]V^7AChTM4M$"cC7U\OA"+*d&Oob1YN6Fm['/fXnh$I,:BulWhp#kJGDiNn`Uu`?g<K#43=Q`_f./cZ(VVQbfBq)=T6Nl-B_ZCn]^9u]:YHVbP.U1&6q#eRlCod7A=OnVdHLunif)T<,TkG[..qo.ZhoXKL2Z%_rc%F<W*m#u3<?r8rl"L=!9"Mnc#'f^LIU&3<s=tK4dn:!\<-,1bha^BCXe[ee([=#hS`0,VB$;##1g^;E<[Ed:.;[QD)!MFJX,GRK.O.GW0Jn0KAd@"MDOSOFO:,oaat3C8X=Ln*iiC"QT#CoH=FL]qHDtOe>_[9nT/"?e_Z@cp"HCFCg3WP@T<Dq>4:0j`hV.p)f6>NO+3NH#j/J:lc![d`@c%?G:Oe^IXX5^L"%%3hU)sR5l&!;%`MjDS]A=-l)W"-m_M=,8TH"a@T`NcFVEf.$ajX(Xt=c];2OL?3GpZ$;";Ia]YY:WH$)&7RG5j[(FPce"PAt8lfXR`l5f-eH92D@7tsEHEO:5)9%[Qb]E%lVYWM1nr.2$q/T]AMSo[bWFkDu'9'G#N"VQS1q7-ob0?=grGhkjXn)F'9Ft/VI^^W/M"1JQL9&JRrpp=J05N2)O>[d@dk4DP7U/p\;Bt8bSg,!s<Z8o2k&Kei&ctT-?4=qN42;%1Xg>^Un.g&6B^Whos4LC`oq]GhEnnJ~>endstream
+Gatm=?$G9t&q-BZd8)coNKB:t0TKKUA&]j(CrYCDGE6)LWIZ*`C8E60-7;$,Dfn^i@"um\cZhFX&>eZl>ISJb*c'c-B3p4XZ1AhprnoNWB<qd5g2<D)`b[V]pZFWA]X-F*-`n/%`\k5NdVH<Sk'Giif0<]HheA\UQsRLZ*NqBW@^?n`IHDKTIYWk'h6)%?c?1iX_8CUXqoi[PU*kB+^[7qEVtOiZ2VejGoo+N6gM>6&Kt3l`(YI,7"GN0;Rb`ipE#l$5Aq./daC-.q'D<+*01D&1qQ@U#"W;,/%?mV^K[;JW*qHO^lL46SdIW?UT%gMFHE?<'[XF[IAAghIV(9Y.2X/,;T=p!:oGX9<ZdJ%rS%/$fP.?S$^R$[AOW17Opd5P%Lj67Kb1md2dUmCOk(KfhA\KYVFSg'V_PQaLY@g&/E<,.GPs].-R66:%-H;-@N_=$WGF7)(`>I'8Ae%<)`('gB"`M,%;BbJX#2Jfe%ZVmF2]kNLiPF^QSa(LNflj%?TsBKtKQ`?'cWIB%UGn"h8]Z,_XK6_TPe^`9V1D/aPD/.%Y)=DU['0PTKROUrF#Fe9XqYo]FBRd[M<A.-KLaFY4n;-u4;VFKXJ<f[8qc>J):?nK1-tW"0_GQ6YdBcfE$irQC!IJt`N9*[e7#-DO7m"K8hD:8!7[/Os$b",XZhXccWp00"[sanV@pn,HtCUBF%LkES%,9$r6&>bC3Ra;L=9]oS#[_>\X!<RAGF5N4YrM*aF:uCa[D<6>X"#L%`R*.fBfK_$Q4Yd\ORH-`piaY0Is:>Oca!i/i6GM=$3\X?jtZT4=U5jfiSB7,%I`c9H`8/(@nk[&0T5][t<X^34QR@c2Pn(LXT]3G&YF'7[I1dr1?[o\^9TSAfM=7/W7hB%p*@O$-O,Eh%XYBeg`[[^3B2Q:t>%a5>W:\!c/`E#SVe>Vi2dN1)*;&)GB\L8:Yii$V!Qq$&UK*:'.7Z!Ys\Og-.%U7./5;!@k?RKTdkqjdD.=(+`<CSf>ub3.Xs25;LlJ"M9i?eaWVtJBNbN"=N[EQX/Vr37sgD0sYJNiaCV)m4Qhr-gZ<Z8&C;?qrMs6-cR7h_3SdAC<e.UbElC+5E-+DBUl9"P)(Li2Zt>%EgX%/Sn3^,2s<_UDPe,OQqBk2K8!"<U(Sp9W<hQO#.njjOa&^&U+2])9Jj+CHrDW(pp6&1;#rk2pIsVUN.FVkEN4-+PPiYSk,$;*ME0_U,:X[e<SplSa8P1U!W-PcI^e8ngUmFH\8qD,J]k*.^Tg=2]gfU"4>fl[MoQi"LQh0'8BI@Q)S"AZDkN7570d#H9<e^+KC/"malHV0\1h'<Bp4uP72GAlYkt33mmA%t:@#i6hS48.eAF?.`mE7P2DI$\`BmXLF._Qf<+eH4TU'/B'k@gI'8EC@9Qh*?>6?1%`n)KA7)?>8^O=O!OS8mmC;JdDr0s2pEugB(&=/`i4__,@d:@'J?:GO)3*qi7Og1.GRH0f8a+h\PH18H[^Zj6D]75=M`]RC=-,\Q;USnF]>#q!8,8E=/197JOASr*I*Lf!/n6;$fkfLm[%q?jm58UPX,GT(-LFhUL-Yo2If:DFB:ni9Y)Ka>3@h\M\oQ2CpTqM<'AFS$DG42e^lBjPo4(P";kk*jnp4o#2ab?79dNO#UU_,_?JaroN#?/1G<duj`2joci+RiC?I0IilWW3E=hh8:qms\7uD)C'\kHmt$dF2OFog;\149lQm[7-MdE?fjulCe46(@sD;a'o"3bIJ2`a%s#Z]jh6(FF%NFk+M'>(!C6F?0ZRDg'W2)g$Vb'?O7U*k\o!;S)e&_/7\6;Lif:V;O>a;r8QKqBdRq,4PScR+DkYR@>@!igYmNo02mGW-*f6BO1le?_bpOi)B6CB&ZqArB%!]/3P:rC#-=+m_s>Lnol,.;]"U;f7-jK@EoJ[_4DEE;e.P/'"LhPc8EE1ueh]Uk@4frXBj`W(($X?dpn>n?ZqB/ch*JI`Y(<9??Lp>:&"R#%QK9;J;BN8QZG9Qh5g'KaKQIlaGm!5[fW#W"OCEd,C!O!c'$mdGk(ZKE/O9I5?).NT8R<3^TN.:8@K84d&O/nXjA;(3][?MJ(:`'PZJPr^6nGJ"/@h^LP@>,3?8/`-aP77PQ>6sSYBA9nB"kb@neW.ofB%t=Y`h\Z3B3#r')HaVTOC\W(g6>_Wc'B[L_lam[W:X*R@t,ZhuCRQ,0FJ2<me,XD,?6i=Y[AlG:LC>%l-J5Fq_Vgl64oM2hP"lbR6u4*3Oo2Cg'f#)_@C^;-!rTeVO'7TeNU:!KM3DQ3Bc74WO1hWS;arYRdGtpN?#\+sBNV6sKiY\Aq:J-@So1M[6GG`%o180S`gaEX.(Y#Y=%cpXsVF"iR]7Q)r45A)F1CkcZ1]]EM>W)<:E7Ha,T2CX!P`"*-LU9Tr4,1fj;meonDh]1>J)IAZLHG!>(;EA3+o=)BQ*49i5(8([4>hV1QP:*sQhYqO2u/-P@oXj@FcXFK<qY,oB&OpMCCMAfZ1%j2OW,iu&e"\qdn[S"_fF@OehhV6h4s5%#U8'`MM1G_T`A_X,Ll+90[pGASs9n9$9!NQ:>(#p_X"g?S"n5]WUL3=^n"Yt!6^:YOHog^tGh1.k`Z"m=1q\c#ui:&J1V9))rk&cX$q/1BMN%/t6X?,C"B)0CubDtkA`)!IaG;5Pka_cNXIX5sUk+?sb#Q%S85!?C?f654$Rr1CCF9K$bDsOXb<Dr7Bfm#VeIiE]M9PD8KBd.nPl?3^6oV*=3mIR@S5S_L"JMf7CdZu."MifntP1jZb!]M`5YBF/`+Aj#-&buKS85WU>!iQA4,A`M)0D%!C'>^^8>\>Te5nUjkBB9rfQ*YuW)7Tn@Mq$I>s-ORZ3%Z4KDcCOki)*'U>/Y+>k1W+#q/*m8_1!MU",4ih-BJcQ!2]:mNB\WM8oJfH/pM2*>6,4n1>qgPP'RR@A5jC?6bA*\/1?bImD'd&L?iki\JqdiQ4BP@lW#aW&"NJ_6qAni(Z7,Y#p1icqDk"Ubd0H9/qqNcN"8N2Qc$k^!4rVJ'>.MNc-``'(0V%Cn[s3n!lC[:f,d&fGC$hj"+M\^SDT=G(D,D1P+0S_[Qb_e>Yj&B5PTX`]KT";?Ea;27s`aKN>qk?j8,FM)#XaC:9_$]E%Et*mY(kbVD8s"SP5U8R*F!;DL(e\H):*i]]+)!)#XG$VCS&I1q_,[Cr6YI8^,G.br.SWi.Q!@@1qq520=+[gPFsU3=-/$s0dTED[s_-L.*'I:I`Cd6hW*[.P%q)Y'/u_eJtnjFNV%]:^c-9lOo<X;$5Su1QjVbebc7n`AgilFFm\5*CaJlgG>1G-OOM(_:A3lcl]S)2hS^kE&##8)]17Mh"C,[U"coQXd#%L=ufU$Zpu>5\%Xg^hYtq+A,kp$B=%MTG'870Q&03&ocD^NX[hAqHNaSCUWTs2>>DDeC3D8"08]$Bgcf6F3u@FWWlu%!Mme5=0BBF;B+-gDorV'?Lp>m:W'3%jBk/d*obWou]5Kcr=rF\crOI.IZ(gI=DCOuLNY\'CH]jfR644C+$16ATmO:Ys"&mZnr36`lR1K!Q4o9j%[JMS3Sb!8gT7.\?lrX2-Vag+scdo)"^H1^"-SZh6Q.juopPf>qJ7D)e<+/J([eN4Aad'bU(bgLJo^pjW]BXIiD\,Q&&NP9ep1a<lc='@BJGFN;Y2rA#V]s.@;MQm!^*u<GZlp[)%#&G<eg0CfA%YP^hB"rI_ud(.dDQ'WX'>fXg)m@=aMpVlh`.L)5YZHZ1gE@!r7p\OC^?Q1=9a!c\@CY+P03;Q/K$8"bCiT20H0_+&/FeB&n18.&(8.6ir~>endstream
 endobj
 xref
-0 17
+0 19
 0000000000 65535 f 
 0000000061 00000 n 
 0000000102 00000 n 
 0000000209 00000 n 
 0000000321 00000 n 
-0000000488 00000 n 
-0000000664 00000 n 
-0000000875 00000 n 
-0000001071 00000 n 
-0000001298 00000 n 
-0000001509 00000 n 
-0000001735 00000 n 
-0000001956 00000 n 
-0000002214 00000 n 
-0000002284 00000 n 
-0000002597 00000 n 
-0000002658 00000 n 
+0000000490 00000 n 
+0000000668 00000 n 
+0000000849 00000 n 
+0000001059 00000 n 
+0000001249 00000 n 
+0000001476 00000 n 
+0000001659 00000 n 
+0000001834 00000 n 
+0000002025 00000 n 
+0000002204 00000 n 
+0000002476 00000 n 
+0000002546 00000 n 
+0000003097 00000 n 
+0000003158 00000 n 
 trailer
 <<
 /ID 
-[<24dd79b48747aca6381dc5e52325a3d6><24dd79b48747aca6381dc5e52325a3d6>]
+[<dbcb8f7ce65362f1fc2b1e7d260c112e><dbcb8f7ce65362f1fc2b1e7d260c112e>]
 % ReportLab generated PDF document -- digest (opensource)
 
-/Info 14 0 R
-/Root 13 0 R
-/Size 17
+/Info 16 0 R
+/Root 15 0 R
+/Size 19
 >>
 startxref
-5585
+7069
 %%EOF

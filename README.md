@@ -12,7 +12,7 @@ AI security researcher and agentic security engineer. I find and disclose vulner
 
 **Open to** security research, application security, and AI security engineering roles, and to scoped source-code audits. Reach me through [vonbrubeck.com/contact](https://www.vonbrubeck.com/contact) or [LinkedIn](https://linkedin.com/in/brubeckr).
 
-[Download my cybersecurity resume](./Ryan_Brubeck_Resume_Cybersecurity_2026.pdf) · [Selected High and Critical findings](https://www.vonbrubeck.com/research) · [Bug write-ups](https://www.vonbrubeck.com/writeups)
+[Personal work portfolio](https://www.vonbrubeck.com/work) · [Download my cybersecurity resume](./Ryan_Brubeck_Resume_Cybersecurity_2026.pdf) · [Selected High and Critical findings](https://www.vonbrubeck.com/research) · [Bug write-ups](https://www.vonbrubeck.com/writeups)
 
 ## Security research
 
@@ -70,7 +70,9 @@ Current research areas include MCP and agent/tool trust boundaries, server-side 
 - [Agent Surface Map](https://github.com/dodge1218/agent-surface-map) — local-first install-risk scanner for MCP servers, skills, plugins, and coding-agent tools; CLI and MCP server, with a top-ten AI tool security review checklist
 - [ProofTicket](https://github.com/dodge1218/pt) — structured handoffs, human approvals, and proof-of-work receipts for human and AI coworkers (Next.js, Prisma, MCP adapter)
 - [zen](https://github.com/dodge1218/zen) — CPU and RAM audit and cleanup for AI-agent workflows
-- [ContextClaw](https://github.com/dodge1218/contextclaw) — deterministic context budgeting for long-running agent sessions
 - [PromptLens](https://github.com/dodge1218/promptlens) — local-first AI usage analytics for exported conversations
 - [task-rag-mcp](https://github.com/dodge1218/task-rag-mcp) — local MCP retrieval for task instructions and project memory
 - [Breaking Apps Hackathon](https://github.com/dodge1218/breaking-apps-hackathon) — AI-assisted Playwright regression checks
+- [VonBrubeck Discovery MCP](https://github.com/dodge1218/vonbrubeck-discovery-mcp) — public discovery interface for VonBrubeck information
+- [Agent Surface Demo MCP](https://github.com/dodge1218/agent-surface-demo-mcp) — demonstration MCP repository for Agent Surface Map
+- [Skill Naming Standard](https://github.com/dodge1218/skill-naming-standard-sample) — free sample for the Agent Skill Builder Pack
